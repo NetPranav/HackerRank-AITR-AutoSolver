@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual envs
+automation/
+.env/
+.automation/
+
+# IDE stuff
+.vscode/
+.idea/
+*.code-workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Selenium driver binaries (if any)
+chromedriver.exe
+geckodriver.exe
